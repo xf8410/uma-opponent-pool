@@ -1,0 +1,9967 @@
+{
+ "schema": "uma-opponent-pool/distribution-1",
+ "source": {
+  "event": "LoH第17期 Top300配队聚合",
+  "track": "京都3000草右外",
+  "period": "2026-11-19/2026-12-01",
+  "horses": 900,
+  "origin": "muxueuma.com公开聚合页 2026-12-27抓取蒸馏",
+  "note": "只含聚合分布，不含玩家ID/队名/逐匹原始样本"
+ },
+ "style_names": {
+  "1": "逃",
+  "2": "先行",
+  "3": "居中",
+  "4": "追赶"
+ },
+ "stat_names": [
+  "速度",
+  "耐力",
+  "力量",
+  "根性",
+  "智力"
+ ],
+ "unknown_skill_ids": [
+  100121,
+  100161,
+  102701211,
+  105301111,
+  200772,
+  201011,
+  201091,
+  201151,
+  201231,
+  201371,
+  201441,
+  201511,
+  100502111,
+  102501211,
+  104401211,
+  104502211,
+  106702211,
+  201022,
+  201221,
+  103602111,
+  104002111
+ ],
+ "unknown_note": "21个技能在本地1000局真实包零样本或持有未发动，触发几何未定版；生成池中出现时标unknown=true，不猜效果",
+ "comps": [
+  {
+   "teams": 157,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 102503,
+     "style": 3
+    }
+   ]
+  },
+  {
+   "teams": 59,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    }
+   ]
+  },
+  {
+   "teams": 22,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 9,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 8,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 5,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 106803,
+     "style": 1
+    },
+    {
+     "card": 100903,
+     "style": 1
+    }
+   ]
+  },
+  {
+   "teams": 5,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 4,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 108902,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 3,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 3,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 108902,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 111501,
+     "style": 4
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 106803,
+     "style": 1
+    },
+    {
+     "card": 100903,
+     "style": 1
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 114101,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 2,
+   "members": [
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    },
+    {
+     "card": 108902,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    },
+    {
+     "card": 111501,
+     "style": 4
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 101703,
+     "style": 2
+    },
+    {
+     "card": 114101,
+     "style": 2
+    },
+    {
+     "card": 108902,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 107501,
+     "style": 3
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    },
+    {
+     "card": 106803,
+     "style": 1
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 111501,
+     "style": 4
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 114101,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 107703,
+     "style": 2
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 107602,
+     "style": 3
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 114101,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 101703,
+     "style": 3
+    },
+    {
+     "card": 102503,
+     "style": 3
+    },
+    {
+     "card": 107501,
+     "style": 3
+    }
+   ]
+  },
+  {
+   "teams": 1,
+   "members": [
+    {
+     "card": 114101,
+     "style": 2
+    },
+    {
+     "card": 101301,
+     "style": 2
+    },
+    {
+     "card": 108902,
+     "style": 2
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "card_id": 107703,
+   "card_name": "[万福龙汤传・顶]成田路",
+   "style": 2,
+   "n": 285,
+   "stats_percentiles": {
+    "p10": [
+     2203,
+     1757,
+     1748,
+     1221,
+     1642
+    ],
+    "median": [
+     2222,
+     1847,
+     1810,
+     1317,
+     1758
+    ],
+    "p90": [
+     2248,
+     1881,
+     1841,
+     1414,
+     1826
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 107703111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 107703211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.8456
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.1544
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415021,
+       "share": 0.9895
+      },
+      {
+       "skill_id": 203502,
+       "share": 0.007
+      },
+      {
+       "skill_id": 203501,
+       "share": 0.0035
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.8351
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.1649
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203561,
+       "share": 0.986
+      },
+      {
+       "skill_id": 203562,
+       "share": 0.014
+      }
+     ]
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203651,
+       "share": 0.9965
+      },
+      {
+       "skill_id": 203652,
+       "share": 0.0035
+      }
+     ]
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.8561
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.1439
+      }
+     ]
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.986
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.014
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201171,
+       "share": 0.993
+      },
+      {
+       "skill_id": 201172,
+       "share": 0.007
+      }
+     ]
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201181,
+       "share": 0.9895
+      },
+      {
+       "skill_id": 201182,
+       "share": 0.0105
+      }
+     ]
+    },
+    {
+     "skill_id": 201311,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201311,
+       "share": 0.9895
+      },
+      {
+       "skill_id": 201312,
+       "share": 0.0105
+      }
+     ]
+    },
+    {
+     "skill_id": 201321,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201321,
+       "share": 0.986
+      },
+      {
+       "skill_id": 201322,
+       "share": 0.014
+      }
+     ]
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204082,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.9333
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.0667
+      }
+     ]
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204292,
+       "share": 0.9965
+      },
+      {
+       "skill_id": 204293,
+       "share": 0.0035
+      }
+     ]
+    },
+    {
+     "skill_id": 203641,
+     "rate": 0.9965,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.6056
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.3944
+      }
+     ]
+    },
+    {
+     "skill_id": 200752,
+     "rate": 0.9965
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.993,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.9258
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.0742
+      }
+     ]
+    },
+    {
+     "skill_id": 203772,
+     "rate": 0.993
+    },
+    {
+     "skill_id": 200332,
+     "rate": 0.9895,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.7411
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.2589
+      }
+     ]
+    },
+    {
+     "skill_id": 202482,
+     "rate": 0.9895
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.986
+    },
+    {
+     "skill_id": 201601,
+     "rate": 0.986
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.9825
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.9789
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.9789
+    },
+    {
+     "skill_id": 202371,
+     "rate": 0.9754,
+     "variants": [
+      {
+       "skill_id": 202371,
+       "share": 0.946
+      },
+      {
+       "skill_id": 202372,
+       "share": 0.054
+      }
+     ]
+    },
+    {
+     "skill_id": 200011,
+     "rate": 0.9754,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.8885
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.1115
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.9754
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.9754
+    },
+    {
+     "skill_id": 204472,
+     "rate": 0.9754
+    },
+    {
+     "skill_id": 204512,
+     "rate": 0.9719
+    },
+    {
+     "skill_id": 202982,
+     "rate": 0.9684
+    },
+    {
+     "skill_id": 203992,
+     "rate": 0.9684
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.9684,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.8587
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.1413
+      }
+     ]
+    },
+    {
+     "skill_id": 204182,
+     "rate": 0.9614,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.9307
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.0693
+      }
+     ]
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.9614
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.9614
+    },
+    {
+     "skill_id": 203852,
+     "rate": 0.9579
+    },
+    {
+     "skill_id": 204012,
+     "rate": 0.9579
+    },
+    {
+     "skill_id": 202801,
+     "rate": 0.9509,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.9705
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.0295
+      }
+     ]
+    },
+    {
+     "skill_id": 204151,
+     "rate": 0.9509,
+     "variants": [
+      {
+       "skill_id": 204151,
+       "share": 0.9705
+      },
+      {
+       "skill_id": 204152,
+       "share": 0.0295
+      }
+     ]
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.9509
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.9509,
+     "variants": [
+      {
+       "skill_id": 204752,
+       "share": 0.9926
+      },
+      {
+       "skill_id": 204751,
+       "share": 0.0074
+      }
+     ]
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.9474
+    },
+    {
+     "skill_id": 203132,
+     "rate": 0.9439
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.9404
+    },
+    {
+     "skill_id": 204571,
+     "rate": 0.9333,
+     "variants": [
+      {
+       "skill_id": 204571,
+       "share": 0.8271
+      },
+      {
+       "skill_id": 204572,
+       "share": 0.1729
+      }
+     ]
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.9298,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.6113
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.3887
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.9263,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.8409
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.1591
+      }
+     ]
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.9228
+    },
+    {
+     "skill_id": 204701,
+     "rate": 0.9193,
+     "variants": [
+      {
+       "skill_id": 204701,
+       "share": 0.9809
+      },
+      {
+       "skill_id": 204702,
+       "share": 0.0191
+      }
+     ]
+    },
+    {
+     "skill_id": 203712,
+     "rate": 0.8807,
+     "variants": [
+      {
+       "skill_id": 203712,
+       "share": 0.8645
+      },
+      {
+       "skill_id": 203711,
+       "share": 0.1355
+      }
+     ]
+    },
+    {
+     "skill_id": 201532,
+     "rate": 0.8421,
+     "variants": [
+      {
+       "skill_id": 201532,
+       "share": 0.7417
+      },
+      {
+       "skill_id": 201531,
+       "share": 0.2583
+      }
+     ]
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.8211
+    },
+    {
+     "skill_id": 204412,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 204002,
+     "rate": 0.7895,
+     "variants": [
+      {
+       "skill_id": 204002,
+       "share": 0.8844
+      },
+      {
+       "skill_id": 204001,
+       "share": 0.1156
+      }
+     ]
+    },
+    {
+     "skill_id": 201611,
+     "rate": 0.7754,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.914
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.086
+      }
+     ]
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.7649
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.7298
+    },
+    {
+     "skill_id": 203422,
+     "rate": 0.7193,
+     "variants": [
+      {
+       "skill_id": 203422,
+       "share": 0.8732
+      },
+      {
+       "skill_id": 203421,
+       "share": 0.1268
+      }
+     ]
+    },
+    {
+     "skill_id": 203222,
+     "rate": 0.7018
+    },
+    {
+     "skill_id": 204812,
+     "rate": 0.6947,
+     "variants": [
+      {
+       "skill_id": 204812,
+       "share": 0.7879
+      },
+      {
+       "skill_id": 204811,
+       "share": 0.2121
+      }
+     ]
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.6526
+    },
+    {
+     "skill_id": 203412,
+     "rate": 0.6491
+    },
+    {
+     "skill_id": 203232,
+     "rate": 0.6105
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.5789
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.5789
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.5789
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5719
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.5684
+    },
+    {
+     "skill_id": 202772,
+     "rate": 0.5579
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.5228
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.5158,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.7007
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.2993
+      }
+     ]
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.5088
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5088
+    },
+    {
+     "skill_id": 200562,
+     "rate": 0.5018
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.4561
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.4281
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.4211
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.4105
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.4035
+    },
+    {
+     "skill_id": 202192,
+     "rate": 0.4035
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.3614
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.3544
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.3298,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.7021
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.2979
+      }
+     ]
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.3088
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.3018
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.2421
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.2281
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.207
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.1789
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.1614
+    },
+    {
+     "skill_id": 204332,
+     "rate": 0.1544,
+     "variants": [
+      {
+       "skill_id": 204332,
+       "share": 0.9318
+      },
+      {
+       "skill_id": 204331,
+       "share": 0.0682
+      }
+     ]
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.1509
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.1474
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.1404
+    },
+    {
+     "skill_id": 202762,
+     "rate": 0.1193,
+     "variants": [
+      {
+       "skill_id": 202762,
+       "share": 0.9706
+      },
+      {
+       "skill_id": 202761,
+       "share": 0.0294
+      }
+     ]
+    },
+    {
+     "skill_id": 200582,
+     "rate": 0.1158
+    },
+    {
+     "skill_id": 203472,
+     "rate": 0.1158
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.1158
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.1088
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.1018,
+     "variants": [
+      {
+       "skill_id": 200152,
+       "share": 0.8276
+      },
+      {
+       "skill_id": 200151,
+       "share": 0.1724
+      }
+     ]
+    },
+    {
+     "skill_id": 201902,
+     "rate": 0.1018
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.1018
+    },
+    {
+     "skill_id": 201352,
+     "rate": 0.0632
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.0632
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.0596
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.0526
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.0491,
+     "variants": [
+      {
+       "skill_id": 200162,
+       "share": 0.6429
+      },
+      {
+       "skill_id": 200161,
+       "share": 0.3571
+      }
+     ]
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.0491
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.0456,
+     "variants": [
+      {
+       "skill_id": 200202,
+       "share": 0.6923
+      },
+      {
+       "skill_id": 200201,
+       "share": 0.3077
+      }
+     ]
+    },
+    {
+     "skill_id": 204142,
+     "rate": 0.0421
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.0421
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.0351
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.0316,
+     "variants": [
+      {
+       "skill_id": 200292,
+       "share": 0.8889
+      },
+      {
+       "skill_id": 200291,
+       "share": 0.1111
+      }
+     ]
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.0316
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.0316
+    },
+    {
+     "skill_id": 200432,
+     "rate": 0.0281
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.0281
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.0246
+    },
+    {
+     "skill_id": 201192,
+     "rate": 0.0246
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.0175
+    },
+    {
+     "skill_id": 204732,
+     "rate": 0.0175
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.014
+    },
+    {
+     "skill_id": 204162,
+     "rate": 0.014
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.0105
+    },
+    {
+     "skill_id": 200042,
+     "rate": 0.0105,
+     "variants": [
+      {
+       "skill_id": 200042,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200041,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 201332,
+     "rate": 0.0105
+    },
+    {
+     "skill_id": 210272,
+     "rate": 0.0105
+    },
+    {
+     "skill_id": 200271,
+     "rate": 0.007,
+     "variants": [
+      {
+       "skill_id": 200271,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200272,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 203862,
+     "rate": 0.007
+    },
+    {
+     "skill_id": 200452,
+     "rate": 0.007
+    },
+    {
+     "skill_id": 204531,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200032,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200132,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200282,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200221,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200252,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 202032,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 203632,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200372,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 201342,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200502,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 210042,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 210032,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 210062,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 210121,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200811,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200871,
+     "rate": 0.0035
+    },
+    {
+     "skill_id": 200891,
+     "rate": 0.0035
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.7333
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.7263
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.7018
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.4561
+    },
+    {
+     "skill_id": 910151,
+     "rate": 0.3684
+    }
+   ]
+  },
+  {
+   "card_id": 102503,
+   "card_name": "[幽玄蔷薇]曼城茶座",
+   "style": 3,
+   "n": 242,
+   "stats_percentiles": {
+    "p10": [
+     2204,
+     1765,
+     1761,
+     1228,
+     1647
+    ],
+    "median": [
+     2223,
+     1849,
+     1813,
+     1327,
+     1761
+    ],
+    "p90": [
+     2246,
+     1887,
+     1836,
+     1435,
+     1817
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 102503111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 102503211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.8512
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.1446
+      },
+      {
+       "skill_id": 202552,
+       "share": 0.0041
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415021,
+       "share": 0.7934
+      },
+      {
+       "skill_id": 203502,
+       "share": 0.1942
+      },
+      {
+       "skill_id": 203501,
+       "share": 0.0124
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.6488
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.3512
+      }
+     ]
+    },
+    {
+     "skill_id": 201612,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201612,
+       "share": 0.9876
+      },
+      {
+       "skill_id": 201611,
+       "share": 0.0124
+      }
+     ]
+    },
+    {
+     "skill_id": 202621,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 202621,
+       "share": 0.9876
+      },
+      {
+       "skill_id": 202622,
+       "share": 0.0124
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203651,
+       "share": 0.9917
+      },
+      {
+       "skill_id": 203652,
+       "share": 0.0083
+      }
+     ]
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204181,
+       "share": 0.9876
+      },
+      {
+       "skill_id": 204182,
+       "share": 0.0124
+      }
+     ]
+    },
+    {
+     "skill_id": 204711,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204711,
+       "share": 0.9876
+      },
+      {
+       "skill_id": 204712,
+       "share": 0.0124
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201171,
+       "share": 0.9959
+      },
+      {
+       "skill_id": 201172,
+       "share": 0.0041
+      }
+     ]
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201381,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201381,
+       "share": 0.9917
+      },
+      {
+       "skill_id": 201382,
+       "share": 0.0083
+      }
+     ]
+    },
+    {
+     "skill_id": 201391,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201391,
+       "share": 0.9959
+      },
+      {
+       "skill_id": 201392,
+       "share": 0.0041
+      }
+     ]
+    },
+    {
+     "skill_id": 201412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201661,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203672,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.5537
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.4463
+      }
+     ]
+    },
+    {
+     "skill_id": 204442,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204292,
+       "share": 0.9917
+      },
+      {
+       "skill_id": 204293,
+       "share": 0.0083
+      }
+     ]
+    },
+    {
+     "skill_id": 203641,
+     "rate": 0.9959,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.8257
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.1743
+      }
+     ]
+    },
+    {
+     "skill_id": 202612,
+     "rate": 0.9959
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.9959
+    },
+    {
+     "skill_id": 203772,
+     "rate": 0.9959
+    },
+    {
+     "skill_id": 203852,
+     "rate": 0.9959
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.9917
+    },
+    {
+     "skill_id": 203332,
+     "rate": 0.9917
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.9917
+    },
+    {
+     "skill_id": 200332,
+     "rate": 0.9876,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.8619
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.1381
+      }
+     ]
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.9876
+    },
+    {
+     "skill_id": 202452,
+     "rate": 0.9876
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.9876
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.9835
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.9835
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.9835
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.9793
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.9752,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.5636
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.4364
+      }
+     ]
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.9752
+    },
+    {
+     "skill_id": 204022,
+     "rate": 0.9752
+    },
+    {
+     "skill_id": 204472,
+     "rate": 0.9711
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.9669
+    },
+    {
+     "skill_id": 201601,
+     "rate": 0.9628
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.9587,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.9655
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.0345
+      }
+     ]
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.9421
+    },
+    {
+     "skill_id": 204811,
+     "rate": 0.9256,
+     "variants": [
+      {
+       "skill_id": 204811,
+       "share": 0.9152
+      },
+      {
+       "skill_id": 204812,
+       "share": 0.0848
+      }
+     ]
+    },
+    {
+     "skill_id": 200011,
+     "rate": 0.9215,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.8924
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.1076
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.9091,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.8545
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.1455
+      }
+     ]
+    },
+    {
+     "skill_id": 202801,
+     "rate": 0.8926,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.9815
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.0185
+      }
+     ]
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.8926
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.8802
+    },
+    {
+     "skill_id": 204741,
+     "rate": 0.876,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.9198
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.0802
+      }
+     ]
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.8719,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.5829
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.4171
+      }
+     ]
+    },
+    {
+     "skill_id": 202422,
+     "rate": 0.8636
+    },
+    {
+     "skill_id": 202152,
+     "rate": 0.8471,
+     "variants": [
+      {
+       "skill_id": 202152,
+       "share": 0.7951
+      },
+      {
+       "skill_id": 202151,
+       "share": 0.2049
+      }
+     ]
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.8471
+    },
+    {
+     "skill_id": 204072,
+     "rate": 0.8388,
+     "variants": [
+      {
+       "skill_id": 204072,
+       "share": 0.8177
+      },
+      {
+       "skill_id": 204071,
+       "share": 0.1823
+      }
+     ]
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.8264
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.7727
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.7397
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.7025
+    },
+    {
+     "skill_id": 200612,
+     "rate": 0.6983
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.6818
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.6777
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.6736
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.6281
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.6074
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5992
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.5909
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.5909
+    },
+    {
+     "skill_id": 202592,
+     "rate": 0.5744,
+     "variants": [
+      {
+       "skill_id": 202592,
+       "share": 0.9856
+      },
+      {
+       "skill_id": 202591,
+       "share": 0.0144
+      }
+     ]
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.5248
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.5165,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.688
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.312
+      }
+     ]
+    },
+    {
+     "skill_id": 204512,
+     "rate": 0.5165
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.5165
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.5083
+    },
+    {
+     "skill_id": 204132,
+     "rate": 0.4917
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.4793
+    },
+    {
+     "skill_id": 203152,
+     "rate": 0.4504
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.4463
+    },
+    {
+     "skill_id": 204352,
+     "rate": 0.4339,
+     "variants": [
+      {
+       "skill_id": 204352,
+       "share": 0.6
+      },
+      {
+       "skill_id": 204351,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 202122,
+     "rate": 0.4008
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.3843
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.3678
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.3223
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.281
+    },
+    {
+     "skill_id": 200602,
+     "rate": 0.2645
+    },
+    {
+     "skill_id": 203252,
+     "rate": 0.2355
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.219
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.2149
+    },
+    {
+     "skill_id": 201692,
+     "rate": 0.2066
+    },
+    {
+     "skill_id": 203322,
+     "rate": 0.1942
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.1942
+    },
+    {
+     "skill_id": 200261,
+     "rate": 0.1777,
+     "variants": [
+      {
+       "skill_id": 200261,
+       "share": 0.5814
+      },
+      {
+       "skill_id": 200262,
+       "share": 0.4186
+      }
+     ]
+    },
+    {
+     "skill_id": 202522,
+     "rate": 0.1653
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.1653
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.1612
+    },
+    {
+     "skill_id": 204702,
+     "rate": 0.1405
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.1322,
+     "variants": [
+      {
+       "skill_id": 200152,
+       "share": 0.8125
+      },
+      {
+       "skill_id": 200151,
+       "share": 0.1875
+      }
+     ]
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.1157
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.1033
+    },
+    {
+     "skill_id": 202642,
+     "rate": 0.0909
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.0868
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.0744
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.0661,
+     "variants": [
+      {
+       "skill_id": 200202,
+       "share": 0.75
+      },
+      {
+       "skill_id": 200201,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 202072,
+     "rate": 0.0661
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.0661
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.0579
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.0579
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.0413,
+     "variants": [
+      {
+       "skill_id": 200212,
+       "share": 0.6
+      },
+      {
+       "skill_id": 200211,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.0413,
+     "variants": [
+      {
+       "skill_id": 200292,
+       "share": 0.7
+      },
+      {
+       "skill_id": 200291,
+       "share": 0.3
+      }
+     ]
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.0413
+    },
+    {
+     "skill_id": 210062,
+     "rate": 0.0372
+    },
+    {
+     "skill_id": 201222,
+     "rate": 0.0372
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.0331,
+     "variants": [
+      {
+       "skill_id": 200162,
+       "share": 0.875
+      },
+      {
+       "skill_id": 200161,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.0289
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.0289
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.0289
+    },
+    {
+     "skill_id": 200252,
+     "rate": 0.0248,
+     "variants": [
+      {
+       "skill_id": 200252,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200251,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.0248
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.0248
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.0207,
+     "variants": [
+      {
+       "skill_id": 200172,
+       "share": 0.8
+      },
+      {
+       "skill_id": 200171,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 203732,
+     "rate": 0.0207
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.0165
+    },
+    {
+     "skill_id": 200831,
+     "rate": 0.0165
+    },
+    {
+     "skill_id": 200271,
+     "rate": 0.0124
+    },
+    {
+     "skill_id": 200042,
+     "rate": 0.0124,
+     "variants": [
+      {
+       "skill_id": 200042,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200041,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 200232,
+     "rate": 0.0124
+    },
+    {
+     "skill_id": 201542,
+     "rate": 0.0124,
+     "variants": [
+      {
+       "skill_id": 201542,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 201541,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.0124
+    },
+    {
+     "skill_id": 204222,
+     "rate": 0.0124
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 200032,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 200132,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 204142,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 200282,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 202542,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 203372,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 204732,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 204772,
+     "rate": 0.0083,
+     "variants": [
+      {
+       "skill_id": 204772,
+       "share": 0.5
+      },
+      {
+       "skill_id": 204771,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200762,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 210032,
+     "rate": 0.0083
+    },
+    {
+     "skill_id": 201631,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 200052,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 204243,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 203952,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 202602,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 203662,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 200432,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 210022,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 210072,
+     "rate": 0.0041
+    },
+    {
+     "skill_id": 210272,
+     "rate": 0.0041
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101351,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.8884
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.6612
+    },
+    {
+     "skill_id": 910881,
+     "rate": 0.595
+    },
+    {
+     "skill_id": 911081,
+     "rate": 0.5537
+    },
+    {
+     "skill_id": 900131,
+     "rate": 0.3306
+    }
+   ]
+  },
+  {
+   "card_id": 101703,
+   "card_name": "[Adamant Sovereign]鲁道夫象征",
+   "style": 3,
+   "n": 200,
+   "stats_percentiles": {
+    "p10": [
+     2203,
+     1770,
+     1713,
+     1251,
+     1650
+    ],
+    "median": [
+     2223,
+     1848,
+     1806,
+     1353,
+     1769
+    ],
+    "p90": [
+     2244,
+     1888,
+     1834,
+     1462,
+     1820
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 101703111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 101703211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.86
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.14
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415021,
+       "share": 0.79
+      },
+      {
+       "skill_id": 203502,
+       "share": 0.21
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202621,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 202621,
+       "share": 0.965
+      },
+      {
+       "skill_id": 202622,
+       "share": 0.035
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203561,
+       "share": 0.99
+      },
+      {
+       "skill_id": 203562,
+       "share": 0.01
+      }
+     ]
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203651,
+       "share": 0.99
+      },
+      {
+       "skill_id": 203652,
+       "share": 0.01
+      }
+     ]
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204181,
+       "share": 0.975
+      },
+      {
+       "skill_id": 204182,
+       "share": 0.025
+      }
+     ]
+    },
+    {
+     "skill_id": 204711,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204711,
+       "share": 0.97
+      },
+      {
+       "skill_id": 204712,
+       "share": 0.03
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.78
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.22
+      }
+     ]
+    },
+    {
+     "skill_id": 204792,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201171,
+       "share": 0.98
+      },
+      {
+       "skill_id": 201172,
+       "share": 0.02
+      }
+     ]
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201181,
+       "share": 0.98
+      },
+      {
+       "skill_id": 201182,
+       "share": 0.02
+      }
+     ]
+    },
+    {
+     "skill_id": 201381,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201381,
+       "share": 0.98
+      },
+      {
+       "skill_id": 201382,
+       "share": 0.02
+      }
+     ]
+    },
+    {
+     "skill_id": 201391,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201391,
+       "share": 0.97
+      },
+      {
+       "skill_id": 201392,
+       "share": 0.03
+      }
+     ]
+    },
+    {
+     "skill_id": 201412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203332,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203672,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.86
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.14
+      }
+     ]
+    },
+    {
+     "skill_id": 204442,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204292,
+       "share": 0.98
+      },
+      {
+       "skill_id": 204293,
+       "share": 0.02
+      }
+     ]
+    },
+    {
+     "skill_id": 204432,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 0.995,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.6482
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.3518
+      }
+     ]
+    },
+    {
+     "skill_id": 201612,
+     "rate": 0.995,
+     "variants": [
+      {
+       "skill_id": 201612,
+       "share": 0.9799
+      },
+      {
+       "skill_id": 201611,
+       "share": 0.0201
+      }
+     ]
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.995
+    },
+    {
+     "skill_id": 203592,
+     "rate": 0.995
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.995
+    },
+    {
+     "skill_id": 203641,
+     "rate": 0.99,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.7525
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.2475
+      }
+     ]
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.99
+    },
+    {
+     "skill_id": 203772,
+     "rate": 0.99
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.985,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.8629
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.1371
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.985
+    },
+    {
+     "skill_id": 200752,
+     "rate": 0.985,
+     "variants": [
+      {
+       "skill_id": 200752,
+       "share": 0.9949
+      },
+      {
+       "skill_id": 200751,
+       "share": 0.0051
+      }
+     ]
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.985
+    },
+    {
+     "skill_id": 203852,
+     "rate": 0.985
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.98
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.975
+    },
+    {
+     "skill_id": 202452,
+     "rate": 0.97
+    },
+    {
+     "skill_id": 200332,
+     "rate": 0.965,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.8549
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.1451
+      }
+     ]
+    },
+    {
+     "skill_id": 201601,
+     "rate": 0.96
+    },
+    {
+     "skill_id": 204472,
+     "rate": 0.955
+    },
+    {
+     "skill_id": 200592,
+     "rate": 0.95
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.95
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.93
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.93
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.93,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.8871
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.1129
+      }
+     ]
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.91
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.91
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.9,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.7222
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.2778
+      }
+     ]
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.9,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.7944
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.2056
+      }
+     ]
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.86
+    },
+    {
+     "skill_id": 202152,
+     "rate": 0.855,
+     "variants": [
+      {
+       "skill_id": 202152,
+       "share": 0.7836
+      },
+      {
+       "skill_id": 202151,
+       "share": 0.2164
+      }
+     ]
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.855
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.85
+    },
+    {
+     "skill_id": 204741,
+     "rate": 0.845,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.9349
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.0651
+      }
+     ]
+    },
+    {
+     "skill_id": 202801,
+     "rate": 0.84,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.9524
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.0476
+      }
+     ]
+    },
+    {
+     "skill_id": 204811,
+     "rate": 0.84,
+     "variants": [
+      {
+       "skill_id": 204811,
+       "share": 0.9107
+      },
+      {
+       "skill_id": 204812,
+       "share": 0.0893
+      }
+     ]
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.835
+    },
+    {
+     "skill_id": 204022,
+     "rate": 0.83
+    },
+    {
+     "skill_id": 203952,
+     "rate": 0.81
+    },
+    {
+     "skill_id": 204072,
+     "rate": 0.805,
+     "variants": [
+      {
+       "skill_id": 204072,
+       "share": 0.7205
+      },
+      {
+       "skill_id": 204071,
+       "share": 0.2795
+      }
+     ]
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 202422,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.79
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.76
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.72
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.675
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.675
+    },
+    {
+     "skill_id": 204142,
+     "rate": 0.65
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.62
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.605
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.59
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.56,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.9018
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.0982
+      }
+     ]
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.56
+    },
+    {
+     "skill_id": 202592,
+     "rate": 0.55,
+     "variants": [
+      {
+       "skill_id": 202592,
+       "share": 0.9818
+      },
+      {
+       "skill_id": 202591,
+       "share": 0.0182
+      }
+     ]
+    },
+    {
+     "skill_id": 204132,
+     "rate": 0.545
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.495
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.49
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.49
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.44
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.435
+    },
+    {
+     "skill_id": 203152,
+     "rate": 0.425
+    },
+    {
+     "skill_id": 204512,
+     "rate": 0.395
+    },
+    {
+     "skill_id": 204352,
+     "rate": 0.38,
+     "variants": [
+      {
+       "skill_id": 204352,
+       "share": 0.5132
+      },
+      {
+       "skill_id": 204351,
+       "share": 0.4868
+      }
+     ]
+    },
+    {
+     "skill_id": 202122,
+     "rate": 0.36
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.34
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.335
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 201692,
+     "rate": 0.27
+    },
+    {
+     "skill_id": 203252,
+     "rate": 0.245
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.215
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.19,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.7368
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.2632
+      }
+     ]
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.185
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.18
+    },
+    {
+     "skill_id": 202522,
+     "rate": 0.15
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.115
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 203322,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.095,
+     "variants": [
+      {
+       "skill_id": 200152,
+       "share": 0.9474
+      },
+      {
+       "skill_id": 200151,
+       "share": 0.0526
+      }
+     ]
+    },
+    {
+     "skill_id": 200602,
+     "rate": 0.09
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.08
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.08
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.08
+    },
+    {
+     "skill_id": 202642,
+     "rate": 0.065
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.065
+    },
+    {
+     "skill_id": 202072,
+     "rate": 0.06
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.055
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.05
+    },
+    {
+     "skill_id": 204702,
+     "rate": 0.045
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.04
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.03
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.03
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.03
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.025,
+     "variants": [
+      {
+       "skill_id": 200202,
+       "share": 0.6
+      },
+      {
+       "skill_id": 200201,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 203732,
+     "rate": 0.025,
+     "variants": [
+      {
+       "skill_id": 203732,
+       "share": 0.8
+      },
+      {
+       "skill_id": 203731,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.02
+    },
+    {
+     "skill_id": 200502,
+     "rate": 0.02
+    },
+    {
+     "skill_id": 201222,
+     "rate": 0.02
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.015,
+     "variants": [
+      {
+       "skill_id": 200212,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200211,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.015
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.015
+    },
+    {
+     "skill_id": 204772,
+     "rate": 0.015,
+     "variants": [
+      {
+       "skill_id": 204772,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 204771,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 210062,
+     "rate": 0.015
+    },
+    {
+     "skill_id": 200252,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 201542,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 200612,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 204732,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.01
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 201631,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 200072,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 200232,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 202542,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 203372,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 210042,
+     "rate": 0.005
+    },
+    {
+     "skill_id": 210272,
+     "rate": 0.005
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101351,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.935
+    },
+    {
+     "skill_id": 910881,
+     "rate": 0.635
+    },
+    {
+     "skill_id": 911081,
+     "rate": 0.595
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.53
+    },
+    {
+     "skill_id": 910151,
+     "rate": 0.325
+    }
+   ]
+  },
+  {
+   "card_id": 101703,
+   "card_name": "[Adamant Sovereign]鲁道夫象征",
+   "style": 2,
+   "n": 72,
+   "stats_percentiles": {
+    "p10": [
+     2204,
+     1787,
+     1743,
+     1269,
+     1636
+    ],
+    "median": [
+     2223,
+     1852,
+     1808,
+     1338,
+     1764
+    ],
+    "p90": [
+     2244,
+     1889,
+     1835,
+     1466,
+     1827
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 101703111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 101703211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.8611
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.1389
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415021,
+       "share": 0.9722
+      },
+      {
+       "skill_id": 203501,
+       "share": 0.0139
+      },
+      {
+       "skill_id": 203502,
+       "share": 0.0139
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 202371,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 202371,
+       "share": 0.8611
+      },
+      {
+       "skill_id": 202372,
+       "share": 0.1389
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203651,
+       "share": 0.9861
+      },
+      {
+       "skill_id": 203652,
+       "share": 0.0139
+      }
+     ]
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.9722
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.0278
+      }
+     ]
+    },
+    {
+     "skill_id": 203241,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.9028
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.0972
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.8472
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.1528
+      }
+     ]
+    },
+    {
+     "skill_id": 204792,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.6944
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.3056
+      }
+     ]
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201171,
+       "share": 0.9861
+      },
+      {
+       "skill_id": 201172,
+       "share": 0.0139
+      }
+     ]
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201181,
+       "share": 0.9861
+      },
+      {
+       "skill_id": 201182,
+       "share": 0.0139
+      }
+     ]
+    },
+    {
+     "skill_id": 201311,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201311,
+       "share": 0.9583
+      },
+      {
+       "skill_id": 201312,
+       "share": 0.0417
+      }
+     ]
+    },
+    {
+     "skill_id": 201321,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201321,
+       "share": 0.9861
+      },
+      {
+       "skill_id": 201322,
+       "share": 0.0139
+      }
+     ]
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.9028
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.0972
+      }
+     ]
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203641,
+     "rate": 0.9861,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.5634
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.4366
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.9861
+    },
+    {
+     "skill_id": 200752,
+     "rate": 0.9861
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.9861
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.9861
+    },
+    {
+     "skill_id": 203852,
+     "rate": 0.9861
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.9722
+    },
+    {
+     "skill_id": 204182,
+     "rate": 0.9722,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.8714
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.1286
+      }
+     ]
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.9722,
+     "variants": [
+      {
+       "skill_id": 204752,
+       "share": 0.9857
+      },
+      {
+       "skill_id": 204751,
+       "share": 0.0143
+      }
+     ]
+    },
+    {
+     "skill_id": 202801,
+     "rate": 0.9583,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.971
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.029
+      }
+     ]
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.9583,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.6522
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.3478
+      }
+     ]
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.9583
+    },
+    {
+     "skill_id": 204012,
+     "rate": 0.9583
+    },
+    {
+     "skill_id": 204512,
+     "rate": 0.9583
+    },
+    {
+     "skill_id": 204571,
+     "rate": 0.9444,
+     "variants": [
+      {
+       "skill_id": 204571,
+       "share": 0.7941
+      },
+      {
+       "skill_id": 204572,
+       "share": 0.2059
+      }
+     ]
+    },
+    {
+     "skill_id": 202982,
+     "rate": 0.9444
+    },
+    {
+     "skill_id": 203132,
+     "rate": 0.9444
+    },
+    {
+     "skill_id": 204082,
+     "rate": 0.9444
+    },
+    {
+     "skill_id": 202482,
+     "rate": 0.9444
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.9306,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.8209
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.1791
+      }
+     ]
+    },
+    {
+     "skill_id": 203992,
+     "rate": 0.9306
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.9306
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.9306
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.9167
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.9167
+    },
+    {
+     "skill_id": 204151,
+     "rate": 0.9028,
+     "variants": [
+      {
+       "skill_id": 204151,
+       "share": 0.9538
+      },
+      {
+       "skill_id": 204152,
+       "share": 0.0462
+      }
+     ]
+    },
+    {
+     "skill_id": 204701,
+     "rate": 0.9028,
+     "variants": [
+      {
+       "skill_id": 204701,
+       "share": 0.9846
+      },
+      {
+       "skill_id": 204702,
+       "share": 0.0154
+      }
+     ]
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.9028
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.9028,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.8615
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.1385
+      }
+     ]
+    },
+    {
+     "skill_id": 203712,
+     "rate": 0.9028,
+     "variants": [
+      {
+       "skill_id": 203712,
+       "share": 0.8615
+      },
+      {
+       "skill_id": 203711,
+       "share": 0.1385
+      }
+     ]
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.8889
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.8611
+    },
+    {
+     "skill_id": 201532,
+     "rate": 0.8056,
+     "variants": [
+      {
+       "skill_id": 201532,
+       "share": 0.8448
+      },
+      {
+       "skill_id": 201531,
+       "share": 0.1552
+      }
+     ]
+    },
+    {
+     "skill_id": 201611,
+     "rate": 0.8056,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.8448
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.1552
+      }
+     ]
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.8056
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.7917
+    },
+    {
+     "skill_id": 203952,
+     "rate": 0.7639
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.7222
+    },
+    {
+     "skill_id": 204412,
+     "rate": 0.7222
+    },
+    {
+     "skill_id": 204812,
+     "rate": 0.7222,
+     "variants": [
+      {
+       "skill_id": 204812,
+       "share": 0.7692
+      },
+      {
+       "skill_id": 204811,
+       "share": 0.2308
+      }
+     ]
+    },
+    {
+     "skill_id": 204002,
+     "rate": 0.6944,
+     "variants": [
+      {
+       "skill_id": 204002,
+       "share": 0.88
+      },
+      {
+       "skill_id": 204001,
+       "share": 0.12
+      }
+     ]
+    },
+    {
+     "skill_id": 204142,
+     "rate": 0.6806
+    },
+    {
+     "skill_id": 203222,
+     "rate": 0.6806
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.6806
+    },
+    {
+     "skill_id": 203422,
+     "rate": 0.625,
+     "variants": [
+      {
+       "skill_id": 203422,
+       "share": 0.8667
+      },
+      {
+       "skill_id": 203421,
+       "share": 0.1333
+      }
+     ]
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.6111
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.6111
+    },
+    {
+     "skill_id": 203412,
+     "rate": 0.5556
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.5278
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5139
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.4861
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.4861
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.4722
+    },
+    {
+     "skill_id": 203702,
+     "rate": 0.4722
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.4722
+    },
+    {
+     "skill_id": 203232,
+     "rate": 0.4583
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.4444
+    },
+    {
+     "skill_id": 202772,
+     "rate": 0.4306
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.4028,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.8276
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.1724
+      }
+     ]
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.4028
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.3889
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.3472
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.3333
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.3194
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.3194
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.2639,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.6842
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.3158
+      }
+     ]
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.2083
+    },
+    {
+     "skill_id": 202192,
+     "rate": 0.2083
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.1806
+    },
+    {
+     "skill_id": 200582,
+     "rate": 0.1667
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.1528
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.1389
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.1111
+    },
+    {
+     "skill_id": 201902,
+     "rate": 0.1111
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.1111
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.0972
+    },
+    {
+     "skill_id": 203472,
+     "rate": 0.0972
+    },
+    {
+     "skill_id": 204332,
+     "rate": 0.0972
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.0972
+    },
+    {
+     "skill_id": 202762,
+     "rate": 0.0833
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.0833
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.0833
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.0694
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.0556
+    },
+    {
+     "skill_id": 200562,
+     "rate": 0.0556
+    },
+    {
+     "skill_id": 200282,
+     "rate": 0.0417,
+     "variants": [
+      {
+       "skill_id": 200282,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200281,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 201352,
+     "rate": 0.0417
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.0417
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.0417
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.0278
+    },
+    {
+     "skill_id": 201332,
+     "rate": 0.0278
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.0278
+    },
+    {
+     "skill_id": 204531,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 203662,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 203732,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 204022,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200452,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200502,
+     "rate": 0.0139
+    },
+    {
+     "skill_id": 200432,
+     "rate": 0.0139
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.8056
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.6667
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.4444
+    },
+    {
+     "skill_id": 910151,
+     "rate": 0.3889
+    }
+   ]
+  },
+  {
+   "card_id": 114101,
+   "card_name": "[命运天选之星]神威启示",
+   "style": 2,
+   "n": 42,
+   "stats_percentiles": {
+    "p10": [
+     2205,
+     1753,
+     1747,
+     1218,
+     1659
+    ],
+    "median": [
+     2226,
+     1843,
+     1813,
+     1309,
+     1736
+    ],
+    "p90": [
+     2247,
+     1882,
+     1847,
+     1421,
+     1823
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 114101111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 114101221,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.8095
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.1905
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.8095
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.1905
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203561,
+       "share": 0.9762
+      },
+      {
+       "skill_id": 203562,
+       "share": 0.0238
+      }
+     ]
+    },
+    {
+     "skill_id": 203641,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.5952
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.4048
+      }
+     ]
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.9762
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.0238
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.9524
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.0476
+      }
+     ]
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.6905
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.3095
+      }
+     ]
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201311,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201321,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201321,
+       "share": 0.9762
+      },
+      {
+       "skill_id": 201322,
+       "share": 0.0238
+      }
+     ]
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204002,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204002,
+       "share": 0.9048
+      },
+      {
+       "skill_id": 204001,
+       "share": 0.0952
+      }
+     ]
+    },
+    {
+     "skill_id": 204082,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204182,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 204372,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.9048
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.0952
+      }
+     ]
+    },
+    {
+     "skill_id": 204412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204622,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203712,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203712,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 203711,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 202801,
+     "rate": 0.9762,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.9756
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.0244
+      }
+     ]
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.9762,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.9024
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.0976
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.9762
+    },
+    {
+     "skill_id": 200061,
+     "rate": 0.9762,
+     "variants": [
+      {
+       "skill_id": 200061,
+       "share": 0.6585
+      },
+      {
+       "skill_id": 200062,
+       "share": 0.3415
+      }
+     ]
+    },
+    {
+     "skill_id": 203222,
+     "rate": 0.9762
+    },
+    {
+     "skill_id": 203852,
+     "rate": 0.9762
+    },
+    {
+     "skill_id": 203992,
+     "rate": 0.9762
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.9762,
+     "variants": [
+      {
+       "skill_id": 204752,
+       "share": 0.9756
+      },
+      {
+       "skill_id": 204751,
+       "share": 0.0244
+      }
+     ]
+    },
+    {
+     "skill_id": 201601,
+     "rate": 0.9762
+    },
+    {
+     "skill_id": 204012,
+     "rate": 0.9524
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.9524,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.9
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.1
+      }
+     ]
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.9524
+    },
+    {
+     "skill_id": 202371,
+     "rate": 0.9286,
+     "variants": [
+      {
+       "skill_id": 202371,
+       "share": 0.8718
+      },
+      {
+       "skill_id": 202372,
+       "share": 0.1282
+      }
+     ]
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.9286
+    },
+    {
+     "skill_id": 203132,
+     "rate": 0.9286
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.9286
+    },
+    {
+     "skill_id": 202482,
+     "rate": 0.9286
+    },
+    {
+     "skill_id": 204571,
+     "rate": 0.9048,
+     "variants": [
+      {
+       "skill_id": 204571,
+       "share": 0.6053
+      },
+      {
+       "skill_id": 204572,
+       "share": 0.3947
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.9048,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.8947
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.1053
+      }
+     ]
+    },
+    {
+     "skill_id": 204151,
+     "rate": 0.881,
+     "variants": [
+      {
+       "skill_id": 204151,
+       "share": 0.9189
+      },
+      {
+       "skill_id": 204152,
+       "share": 0.0811
+      }
+     ]
+    },
+    {
+     "skill_id": 204701,
+     "rate": 0.881
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.881
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 201611,
+     "rate": 0.8333,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.8
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.8333
+    },
+    {
+     "skill_id": 201532,
+     "rate": 0.7619,
+     "variants": [
+      {
+       "skill_id": 201532,
+       "share": 0.6875
+      },
+      {
+       "skill_id": 201531,
+       "share": 0.3125
+      }
+     ]
+    },
+    {
+     "skill_id": 203422,
+     "rate": 0.7619,
+     "variants": [
+      {
+       "skill_id": 203422,
+       "share": 0.875
+      },
+      {
+       "skill_id": 203421,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 204812,
+     "rate": 0.7619,
+     "variants": [
+      {
+       "skill_id": 204812,
+       "share": 0.7812
+      },
+      {
+       "skill_id": 204811,
+       "share": 0.2188
+      }
+     ]
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.7619
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.6905
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.6905
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.6429,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.5185
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.4815
+      }
+     ]
+    },
+    {
+     "skill_id": 203232,
+     "rate": 0.6429
+    },
+    {
+     "skill_id": 203412,
+     "rate": 0.6429
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 203702,
+     "rate": 0.5238
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5238
+    },
+    {
+     "skill_id": 202772,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.4762
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.4762
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.4762
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.4524
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.4524
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.4048
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.4048
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.4048
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.381
+    },
+    {
+     "skill_id": 200261,
+     "rate": 0.3571,
+     "variants": [
+      {
+       "skill_id": 200261,
+       "share": 0.5333
+      },
+      {
+       "skill_id": 200262,
+       "share": 0.4667
+      }
+     ]
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.3571
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.3333
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.2619
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.2143
+    },
+    {
+     "skill_id": 200582,
+     "rate": 0.2143
+    },
+    {
+     "skill_id": 202192,
+     "rate": 0.2143
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.2143
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.1667
+    },
+    {
+     "skill_id": 204332,
+     "rate": 0.1429,
+     "variants": [
+      {
+       "skill_id": 204332,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 204331,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 201352,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 203472,
+     "rate": 0.119
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.119
+    },
+    {
+     "skill_id": 201902,
+     "rate": 0.119
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.119
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.0952
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.0952,
+     "variants": [
+      {
+       "skill_id": 200292,
+       "share": 0.75
+      },
+      {
+       "skill_id": 200291,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.0952
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.0952
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.0714
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 200042,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 200282,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 202762,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.0476
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200182,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200302,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 201192,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 203662,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 203862,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 204732,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 201332,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 201342,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200452,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 200432,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.0238
+    },
+    {
+     "skill_id": 204222,
+     "rate": 0.0238
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 910771,
+     "rate": 0.9048
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.7619
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.6905
+    },
+    {
+     "skill_id": 910151,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.4762
+    },
+    {
+     "skill_id": 920681,
+     "rate": 0.4048
+    }
+   ]
+  },
+  {
+   "card_id": 101301,
+   "card_name": "[Elegance・Line]目白麦昆",
+   "style": 2,
+   "n": 27,
+   "stats_percentiles": {
+    "p10": [
+     2205,
+     1799,
+     1713,
+     1222,
+     1657
+    ],
+    "median": [
+     2222,
+     1865,
+     1811,
+     1300,
+     1798
+    ],
+    "p90": [
+     2244,
+     1884,
+     1833,
+     1396,
+     1834
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 101301111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 101301211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 101301311,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.9259
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.0741
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415021,
+       "share": 0.963
+      },
+      {
+       "skill_id": 203502,
+       "share": 0.037
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.8889
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.1111
+      }
+     ]
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 202801,
+       "share": 0.963
+      },
+      {
+       "skill_id": 202802,
+       "share": 0.037
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203651,
+       "share": 0.9259
+      },
+      {
+       "skill_id": 203652,
+       "share": 0.0741
+      }
+     ]
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.7037
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.2963
+      }
+     ]
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204741,
+       "share": 0.963
+      },
+      {
+       "skill_id": 204742,
+       "share": 0.037
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.8148
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.1852
+      }
+     ]
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201311,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201321,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203642,
+       "share": 0.5185
+      },
+      {
+       "skill_id": 203641,
+       "share": 0.4815
+      }
+     ]
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.7037
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.2963
+      }
+     ]
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204262,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202371,
+     "rate": 0.963,
+     "variants": [
+      {
+       "skill_id": 202371,
+       "share": 0.8077
+      },
+      {
+       "skill_id": 202372,
+       "share": 0.1923
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.963,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.6154
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.3846
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 203992,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 204012,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 204362,
+     "rate": 0.963
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.9259,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.76
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.24
+      }
+     ]
+    },
+    {
+     "skill_id": 202982,
+     "rate": 0.9259
+    },
+    {
+     "skill_id": 204082,
+     "rate": 0.9259
+    },
+    {
+     "skill_id": 204182,
+     "rate": 0.9259,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.8
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.9259
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.9259
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.9259
+    },
+    {
+     "skill_id": 203712,
+     "rate": 0.9259,
+     "variants": [
+      {
+       "skill_id": 203712,
+       "share": 0.52
+      },
+      {
+       "skill_id": 203711,
+       "share": 0.48
+      }
+     ]
+    },
+    {
+     "skill_id": 204572,
+     "rate": 0.8889,
+     "variants": [
+      {
+       "skill_id": 204572,
+       "share": 0.5833
+      },
+      {
+       "skill_id": 204571,
+       "share": 0.4167
+      }
+     ]
+    },
+    {
+     "skill_id": 204151,
+     "rate": 0.8519,
+     "variants": [
+      {
+       "skill_id": 204151,
+       "share": 0.913
+      },
+      {
+       "skill_id": 204152,
+       "share": 0.087
+      }
+     ]
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.8519,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.7826
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.2174
+      }
+     ]
+    },
+    {
+     "skill_id": 203132,
+     "rate": 0.8519
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.8519
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.8519
+    },
+    {
+     "skill_id": 204701,
+     "rate": 0.8148
+    },
+    {
+     "skill_id": 201532,
+     "rate": 0.7778,
+     "variants": [
+      {
+       "skill_id": 201532,
+       "share": 0.9048
+      },
+      {
+       "skill_id": 201531,
+       "share": 0.0952
+      }
+     ]
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.7778
+    },
+    {
+     "skill_id": 203222,
+     "rate": 0.7778
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.7778
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.7407
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.7407,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.85
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.15
+      }
+     ]
+    },
+    {
+     "skill_id": 201611,
+     "rate": 0.7037,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.7368
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.2632
+      }
+     ]
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.7037
+    },
+    {
+     "skill_id": 204002,
+     "rate": 0.6667,
+     "variants": [
+      {
+       "skill_id": 204002,
+       "share": 0.7222
+      },
+      {
+       "skill_id": 204001,
+       "share": 0.2778
+      }
+     ]
+    },
+    {
+     "skill_id": 204412,
+     "rate": 0.6667
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.6296
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.6296
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.6296
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.6296
+    },
+    {
+     "skill_id": 203232,
+     "rate": 0.5926
+    },
+    {
+     "skill_id": 204811,
+     "rate": 0.5556,
+     "variants": [
+      {
+       "skill_id": 204811,
+       "share": 0.5333
+      },
+      {
+       "skill_id": 204812,
+       "share": 0.4667
+      }
+     ]
+    },
+    {
+     "skill_id": 203412,
+     "rate": 0.5556
+    },
+    {
+     "skill_id": 202772,
+     "rate": 0.5556
+    },
+    {
+     "skill_id": 203422,
+     "rate": 0.5185,
+     "variants": [
+      {
+       "skill_id": 203422,
+       "share": 0.6429
+      },
+      {
+       "skill_id": 203421,
+       "share": 0.3571
+      }
+     ]
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.5185
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.4815,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.8462
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.1538
+      }
+     ]
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.4815
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.4815
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.4815
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.4815
+    },
+    {
+     "skill_id": 203702,
+     "rate": 0.4444,
+     "variants": [
+      {
+       "skill_id": 203702,
+       "share": 0.9167
+      },
+      {
+       "skill_id": 203701,
+       "share": 0.0833
+      }
+     ]
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.4444
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.4444
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.4074
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.4074
+    },
+    {
+     "skill_id": 201352,
+     "rate": 0.3704
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.3704
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.3704
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.3704
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.3333
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.2963,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.625
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.375
+      }
+     ]
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.2963
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.2593
+    },
+    {
+     "skill_id": 202192,
+     "rate": 0.2593
+    },
+    {
+     "skill_id": 204332,
+     "rate": 0.2222,
+     "variants": [
+      {
+       "skill_id": 204332,
+       "share": 0.8333
+      },
+      {
+       "skill_id": 204331,
+       "share": 0.1667
+      }
+     ]
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.1852
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.1852
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.1852
+    },
+    {
+     "skill_id": 203472,
+     "rate": 0.1481
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.1481
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.1481
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.1111
+    },
+    {
+     "skill_id": 202762,
+     "rate": 0.1111,
+     "variants": [
+      {
+       "skill_id": 202762,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 202761,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.1111
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.0741
+    },
+    {
+     "skill_id": 201902,
+     "rate": 0.0741
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.0741
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.0741
+    },
+    {
+     "skill_id": 204142,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 200162,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 200252,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 200582,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 203122,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 201332,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 210062,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 210342,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.037
+    },
+    {
+     "skill_id": 204222,
+     "rate": 0.037
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.8889
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.7778
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.6667
+    },
+    {
+     "skill_id": 920681,
+     "rate": 0.3704
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.3333
+    }
+   ]
+  },
+  {
+   "card_id": 108902,
+   "card_name": "[夏凪藏青水滴]高尚骏逸",
+   "style": 2,
+   "n": 10,
+   "stats_percentiles": {
+    "p10": [
+     2203,
+     1709,
+     1694,
+     1251,
+     1635
+    ],
+    "median": [
+     2229,
+     1822,
+     1806,
+     1337,
+     1720
+    ],
+    "p90": [
+     2251,
+     1864,
+     1828,
+     1503,
+     1804
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 108902111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 108902211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203641,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203641,
+       "share": 0.7
+      },
+      {
+       "skill_id": 203642,
+       "share": 0.3
+      }
+     ]
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.7
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.3
+      }
+     ]
+    },
+    {
+     "skill_id": 204571,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204701,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203241,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.6
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.8
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.8
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 204202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.8
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.2
+      }
+     ]
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201311,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201321,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203702,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204182,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.7
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.3
+      }
+     ]
+    },
+    {
+     "skill_id": 204362,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.6
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202371,
+     "rate": 0.9,
+     "variants": [
+      {
+       "skill_id": 202371,
+       "share": 0.7778
+      },
+      {
+       "skill_id": 202372,
+       "share": 0.2222
+      }
+     ]
+    },
+    {
+     "skill_id": 200061,
+     "rate": 0.9,
+     "variants": [
+      {
+       "skill_id": 200061,
+       "share": 0.5556
+      },
+      {
+       "skill_id": 200062,
+       "share": 0.4444
+      }
+     ]
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 202472,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 202982,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 203132,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 203422,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 204082,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 204112,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 204122,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.9,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.8889
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.1111
+      }
+     ]
+    },
+    {
+     "skill_id": 202482,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 202772,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 201532,
+     "rate": 0.8,
+     "variants": [
+      {
+       "skill_id": 201532,
+       "share": 0.75
+      },
+      {
+       "skill_id": 201531,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 201611,
+     "rate": 0.8,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.625
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.375
+      }
+     ]
+    },
+    {
+     "skill_id": 203512,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 204002,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 204372,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.8
+    },
+    {
+     "skill_id": 204151,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.7,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.7143
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.2857
+      }
+     ]
+    },
+    {
+     "skill_id": 201661,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 203222,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 203232,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 203992,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 200352,
+     "rate": 0.7
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 204412,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 200382,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 204811,
+     "rate": 0.5,
+     "variants": [
+      {
+       "skill_id": 204811,
+       "share": 0.6
+      },
+      {
+       "skill_id": 204812,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.5,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.6
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 203032,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204332,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 200582,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 201352,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 202192,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 210282,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.2
+    },
+    {
+     "skill_id": 200202,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 202602,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 200562,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 201902,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 210141,
+     "rate": 0.1
+    },
+    {
+     "skill_id": 200941,
+     "rate": 0.1
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.9
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.6
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.4
+    },
+    {
+     "skill_id": 900231,
+     "rate": 0.3
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.3
+    }
+   ]
+  },
+  {
+   "card_id": 106803,
+   "card_name": "[结愿终华]北部玄驹",
+   "style": 1,
+   "n": 8,
+   "stats_percentiles": {
+    "p10": [
+     2221,
+     1628,
+     1749,
+     1266,
+     1542
+    ],
+    "median": [
+     2229,
+     1853,
+     1791,
+     1319,
+     1685
+    ],
+    "p90": [
+     2264,
+     1893,
+     1809,
+     1462,
+     1759
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 106803111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 106803211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201271,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204481,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204481,
+       "share": 0.875
+      },
+      {
+       "skill_id": 204482,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203241,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.875
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 200431,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200061,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200061,
+       "share": 0.625
+      },
+      {
+       "skill_id": 200062,
+       "share": 0.375
+      }
+     ]
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200332,
+       "share": 0.875
+      },
+      {
+       "skill_id": 200331,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 200462,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200542,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201241,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201251,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201661,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203032,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203652,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203652,
+       "share": 0.875
+      },
+      {
+       "skill_id": 203651,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204092,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204122,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204342,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.875
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.125
+      }
+     ]
+    },
+    {
+     "skill_id": 204512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200352,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200532,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201262,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202681,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 200191,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 203212,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 204492,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 203262,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 200452,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.875
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.75,
+     "variants": [
+      {
+       "skill_id": 200142,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200141,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 203472,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 204812,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 204892,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 202392,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 203272,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 203462,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 201282,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.5,
+     "variants": [
+      {
+       "skill_id": 200262,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200261,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 201521,
+     "rate": 0.5,
+     "variants": [
+      {
+       "skill_id": 201521,
+       "share": 0.75
+      },
+      {
+       "skill_id": 201522,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204472,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204552,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 204392,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 200151,
+     "rate": 0.25,
+     "variants": [
+      {
+       "skill_id": 200151,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200152,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200292,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 203952,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 202582,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200172,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200272,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200302,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200161,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200232,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 202462,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 202692,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 210062,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.125
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.125
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 910771,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.625
+    },
+    {
+     "skill_id": 920241,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 900131,
+     "rate": 0.375
+    },
+    {
+     "skill_id": 920181,
+     "rate": 0.375
+    }
+   ]
+  },
+  {
+   "card_id": 100903,
+   "card_name": "[陣風の花紺青]ダイワスカーレット",
+   "style": 1,
+   "n": 7,
+   "stats_percentiles": {
+    "p10": [
+     2223,
+     1757,
+     1788,
+     1241,
+     1637
+    ],
+    "median": [
+     2231,
+     1857,
+     1809,
+     1323,
+     1802
+    ],
+    "p90": [
+     2264,
+     1895,
+     1835,
+     1395,
+     1830
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 100903111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 100903211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201271,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201612,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201612,
+       "share": 0.8571
+      },
+      {
+       "skill_id": 201611,
+       "share": 0.1429
+      }
+     ]
+    },
+    {
+     "skill_id": 202681,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204071,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204071,
+       "share": 0.8571
+      },
+      {
+       "skill_id": 204072,
+       "share": 0.1429
+      }
+     ]
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204181,
+       "share": 0.8571
+      },
+      {
+       "skill_id": 204182,
+       "share": 0.1429
+      }
+     ]
+    },
+    {
+     "skill_id": 204481,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203241,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200431,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200062,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.5714
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.4286
+      }
+     ]
+    },
+    {
+     "skill_id": 200542,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201241,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201251,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201661,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202812,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203032,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203212,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203652,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204122,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204342,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204492,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204552,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204892,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200352,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200532,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202822,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203262,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200452,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201262,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200881,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 0.8571,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.6667
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.3333
+      }
+     ]
+    },
+    {
+     "skill_id": 200192,
+     "rate": 0.8571,
+     "variants": [
+      {
+       "skill_id": 200192,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200191,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200462,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 203462,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 204092,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 204472,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 200141,
+     "rate": 0.7143,
+     "variants": [
+      {
+       "skill_id": 200141,
+       "share": 0.6
+      },
+      {
+       "skill_id": 200142,
+       "share": 0.4
+      }
+     ]
+    },
+    {
+     "skill_id": 202172,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 200492,
+     "rate": 0.7143
+    },
+    {
+     "skill_id": 201522,
+     "rate": 0.5714,
+     "variants": [
+      {
+       "skill_id": 201522,
+       "share": 0.5
+      },
+      {
+       "skill_id": 201521,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200332,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 201591,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 202392,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 204812,
+     "rate": 0.5714,
+     "variants": [
+      {
+       "skill_id": 204812,
+       "share": 0.75
+      },
+      {
+       "skill_id": 204811,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 202462,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 203272,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 210372,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 202161,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 201651,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 200742,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 210012,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 210292,
+     "rate": 0.2857
+    },
+    {
+     "skill_id": 201641,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 200212,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 203952,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 201192,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 204732,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 200472,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 201202,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 210362,
+     "rate": 0.1429
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.1429
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 910771,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 91101411,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.8571
+    },
+    {
+     "skill_id": 920241,
+     "rate": 0.5714
+    },
+    {
+     "skill_id": 920231,
+     "rate": 0.4286
+    },
+    {
+     "skill_id": 900131,
+     "rate": 0.4286
+    }
+   ]
+  },
+  {
+   "card_id": 111501,
+   "card_name": "[总揽]黄金巨匠",
+   "style": 4,
+   "n": 4,
+   "stats_percentiles": {
+    "p10": [
+     2224,
+     1766,
+     1808,
+     1300,
+     1700
+    ],
+    "median": [
+     2226,
+     1807,
+     1816,
+     1321,
+     1737
+    ],
+    "p90": [
+     2250,
+     1865,
+     1829,
+     1344,
+     1766
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 111501221,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 111501111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 415011,
+       "share": 0.75
+      },
+      {
+       "skill_id": 202551,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200331,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200331,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200332,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200511,
+       "share": 0.75
+      },
+      {
+       "skill_id": 415041,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 201612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202851,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 202851,
+       "share": 0.5
+      },
+      {
+       "skill_id": 202852,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204811,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203241,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203241,
+       "share": 0.75
+      },
+      {
+       "skill_id": 203242,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200191,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200062,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200062,
+       "share": 0.75
+      },
+      {
+       "skill_id": 200061,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 200462,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201451,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201461,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201661,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202522,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202662,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202902,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202922,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202932,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203532,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203582,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 203642,
+       "share": 0.75
+      },
+      {
+       "skill_id": 203641,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 203762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204122,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.75
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204522,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204522,
+       "share": 0.5
+      },
+      {
+       "skill_id": 204521,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 204642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200352,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204392,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204392,
+       "share": 0.75
+      },
+      {
+       "skill_id": 204391,
+       "share": 0.25
+      }
+     ]
+    },
+    {
+     "skill_id": 200492,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202972,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210101,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 202012,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 202562,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 203302,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 204072,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 204622,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 202882,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 203362,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204752,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200851,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200881,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200022,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200262,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200142,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200152,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 201212,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 202722,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 203152,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 203702,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 204512,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 204802,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 202892,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 203902,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 200432,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210032,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210052,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.25
+    },
+    {
+     "skill_id": 210352,
+     "rate": 0.25
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 911081,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 91101351,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 901171,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.75
+    },
+    {
+     "skill_id": 910321,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 901021,
+     "rate": 0.5
+    }
+   ]
+  },
+  {
+   "card_id": 107501,
+   "card_name": "[白光のレガリア]デアリングタクト",
+   "style": 3,
+   "n": 2,
+   "stats_percentiles": {
+    "p10": [
+     2219,
+     1665,
+     1774,
+     1363,
+     1725
+    ],
+    "median": [
+     2227,
+     1706,
+     1790,
+     1365,
+     1761
+    ],
+    "p90": [
+     2234,
+     1746,
+     1806,
+     1367,
+     1797
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 107501111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415041,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202151,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202621,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204351,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204711,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204811,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204391,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200011,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200012,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200191,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200191,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200192,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200141,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 200141,
+       "share": 0.5
+      },
+      {
+       "skill_id": 200142,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200462,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201381,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201391,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201611,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 201611,
+       "share": 0.5
+      },
+      {
+       "skill_id": 201612,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202452,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202562,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203332,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203362,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203502,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203672,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204112,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204122,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204132,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204182,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204182,
+       "share": 0.5
+      },
+      {
+       "skill_id": 204181,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 204362,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204372,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204382,
+     "rate": 1.0,
+     "variants": [
+      {
+       "skill_id": 204382,
+       "share": 0.5
+      },
+      {
+       "skill_id": 204381,
+       "share": 0.5
+      }
+     ]
+    },
+    {
+     "skill_id": 204442,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204622,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200352,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200492,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202422,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204022,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204432,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210282,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200881,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203241,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204202,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204792,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200062,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202122,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202662,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202682,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 202792,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 203152,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 203252,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204742,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 201692,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 201581,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 201601,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210082,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210091,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210101,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210111,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210131,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210262,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210382,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 204762,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 210392,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 200911,
+     "rate": 0.5
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 910881,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 91101351,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910771,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 911081,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 920061,
+     "rate": 0.5
+    },
+    {
+     "skill_id": 900131,
+     "rate": 0.5
+    }
+   ]
+  },
+  {
+   "card_id": 107602,
+   "card_name": "[Nouvelle pousse]樱花桂冠",
+   "style": 3,
+   "n": 1,
+   "stats_percentiles": {
+    "p10": [
+     2249,
+     1754,
+     1825,
+     1335,
+     1650
+    ],
+    "median": [
+     2249,
+     1754,
+     1825,
+     1335,
+     1650
+    ],
+    "p90": [
+     2249,
+     1754,
+     1825,
+     1335,
+     1650
+    ]
+   },
+   "skill_families": [
+    {
+     "skill_id": 107602111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 107602211,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 415021,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200361,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200511,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202621,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202801,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203561,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204381,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204711,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204741,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204811,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204391,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210401,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200011,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200191,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204202,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200061,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200141,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200332,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200462,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201171,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201181,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201381,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201391,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201412,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201591,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201651,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201661,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202012,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202172,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202452,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202522,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202562,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202612,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202662,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203302,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203332,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203362,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203512,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203592,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203642,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203672,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203772,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203852,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204072,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204122,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204362,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204442,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204472,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204622,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204752,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200352,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200382,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203242,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204292,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200492,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 200602,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 201601,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 202422,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 203322,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204022,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204432,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210082,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210091,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210101,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210111,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210131,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210141,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210262,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 210282,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 204762,
+     "rate": 1.0
+    }
+   ],
+   "inherited": [
+    {
+     "skill_id": 900061,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 901271,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910151,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 910881,
+     "rate": 1.0
+    },
+    {
+     "skill_id": 91101351,
+     "rate": 1.0
+    }
+   ]
+  }
+ ],
+ "skill_names": {
+  "200011": "顺时针◎",
+  "200012": "顺时针○",
+  "200022": "逆时针○",
+  "200032": "东京竞马场○",
+  "200041": "中山竞马场◎",
+  "200042": "中山竞马场○",
+  "200052": "阪神竞马场○",
+  "200061": "京都竞马场◎",
+  "200062": "京都竞马场○",
+  "200072": "中京竞马场○",
+  "200132": "根干距离○",
+  "200141": "非根干距离◎",
+  "200142": "非根干距离○",
+  "200151": "好马场◎",
+  "200152": "好马场○",
+  "200161": "路况不佳◎",
+  "200162": "路况不佳○",
+  "200171": "春马娘◎",
+  "200172": "春马娘○",
+  "200182": "夏马娘○",
+  "200191": "秋马娘◎",
+  "200192": "秋马娘○",
+  "200201": "冬马娘◎",
+  "200202": "冬马娘○",
+  "200211": "晴天◎",
+  "200212": "晴天○",
+  "200221": "阴天◎",
+  "200232": "雨天○",
+  "200251": "擅长内枠◎",
+  "200252": "擅长内枠○",
+  "200261": "擅长外枠◎",
+  "200262": "擅长外枠○",
+  "200271": "独自一人◎",
+  "200272": "独自一人○",
+  "200281": "对抗意识◎",
+  "200282": "对抗意识○",
+  "200291": "彻底标记◎",
+  "200292": "彻底标记○",
+  "200302": "伏兵○",
+  "200331": "弧线教授",
+  "200332": "弯道巧者○",
+  "200352": "弯道回复○",
+  "200361": "疾风一文字",
+  "200372": "直线加速",
+  "200382": "直线回复",
+  "200431": "专注",
+  "200432": "集中力",
+  "200452": "距离感",
+  "200462": "加快步伐",
+  "200472": "保持步伐",
+  "200492": "回避力竭马",
+  "200502": "临机应变",
+  "200511": "全身心",
+  "200532": "先驱",
+  "200542": "疾步",
+  "200562": "保持体力",
+  "200582": "准备突围",
+  "200592": "向前取位",
+  "200602": "超越姿态",
+  "200612": "外道准备",
+  "200642": "直线一气",
+  "200742": "深呼吸",
+  "200751": "内在体验",
+  "200752": "弯里横",
+  "200762": "第二体力槽",
+  "200811": "对居中策略",
+  "200831": "领放牵制",
+  "200851": "领放彷徨",
+  "200871": "先行焦躁",
+  "200881": "先行彷徨",
+  "200891": "居中牵制",
+  "200911": "居中彷徨",
+  "200941": "追赶彷徨",
+  "201171": "长距离直线◎",
+  "201172": "长距离直线○",
+  "201181": "长距离弯道◎",
+  "201182": "长距离弯道○",
+  "201192": "保持领先",
+  "201202": "擅长赶超",
+  "201212": "追击",
+  "201222": "耐力猎手",
+  "201241": "领放直线◎",
+  "201251": "领放弯道◎",
+  "201262": "规避危险",
+  "201271": "领跑者",
+  "201282": "随势而动",
+  "201311": "先行直线◎",
+  "201312": "先行直线○",
+  "201321": "先行弯道◎",
+  "201322": "先行弯道○",
+  "201332": "轻巧舞步",
+  "201342": "直滑降",
+  "201352": "营养补给",
+  "201381": "居中直线◎",
+  "201382": "居中直线○",
+  "201391": "居中弯道◎",
+  "201392": "居中弯道○",
+  "201412": "十万马力",
+  "201451": "追赶直线◎",
+  "201461": "追赶弯道◎",
+  "201521": "领放诀窍◎",
+  "201522": "领放诀窍○",
+  "201531": "先行诀窍◎",
+  "201532": "先行诀窍○",
+  "201541": "居中诀窍◎",
+  "201542": "居中诀窍○",
+  "201581": "登山家",
+  "201591": "爱马仕",
+  "201601": "打好基础",
+  "201611": "翘尾巴",
+  "201612": "爬山虎",
+  "201631": "同理心",
+  "201641": "单枪匹马",
+  "201651": "尾流",
+  "201661": "游戏就到此为止了！",
+  "201692": "安静的呼吸",
+  "201902": "正面决斗",
+  "202012": "热场好戏",
+  "202021": "强攻策",
+  "202032": "可疑的作战策略",
+  "202072": "我行我素",
+  "202122": "不畏之心",
+  "202151": "勇往直前",
+  "202152": "油门全开",
+  "202161": "自制力",
+  "202172": "下坡巧者",
+  "202192": "万无一失",
+  "202371": "势不可当",
+  "202372": "进攻的姿势",
+  "202382": "破局之策",
+  "202392": "拼命",
+  "202422": "鲁莽",
+  "202452": "暴走",
+  "202462": "坚韧不拔",
+  "202472": "毫厘不让",
+  "202482": "施展本领",
+  "202522": "打破常理",
+  "202542": "威压",
+  "202551": "神速",
+  "202552": "快速",
+  "202562": "锁定",
+  "202582": "目不斜视",
+  "202591": "一气呵成",
+  "202592": "火急",
+  "202602": "点火",
+  "202612": "热情洋溢",
+  "202621": "陷阵之志",
+  "202622": "开始出击",
+  "202642": "持之以恒",
+  "202662": "热血涌动",
+  "202681": "气☆氛↑嗨起来",
+  "202682": "暖场",
+  "202692": "打头阵",
+  "202722": "坚强的心",
+  "202761": "打飞它吧！",
+  "202762": "向着胜利",
+  "202772": "瞄准目标",
+  "202792": "中盘巧者",
+  "202801": "先发制人",
+  "202802": "序盘巧者",
+  "202812": "终幕",
+  "202822": "果决",
+  "202851": "一网打尽",
+  "202852": "一跃而上",
+  "202882": "热血沸腾",
+  "202892": "不可动摇",
+  "202902": "动力十足",
+  "202922": "不惜一切",
+  "202932": "踏影",
+  "202972": "把握良机",
+  "202982": "腾跃之意",
+  "203032": "直率一步",
+  "203122": "精益求精",
+  "203132": "致胜一击",
+  "203152": "干柴烈火",
+  "203212": "随心所欲",
+  "203222": "以攻为守",
+  "203232": "急促的步伐",
+  "203241": "连锁反应",
+  "203242": "头绪",
+  "203252": "突袭",
+  "203262": "下定决心",
+  "203272": "冲锋陷阵队长",
+  "203302": "狂烈",
+  "203322": "急降",
+  "203332": "预先准备",
+  "203362": "稳步前行",
+  "203372": "反击",
+  "203412": "踏实努力",
+  "203421": "堂堂正正",
+  "203422": "相信自己",
+  "203462": "快人一步",
+  "203472": "满腔斗志",
+  "203501": "英俊豪杰",
+  "203502": "无与伦比",
+  "203512": "霸气十足",
+  "203532": "登龙门",
+  "203561": "拼死努力",
+  "203562": "奋斗",
+  "203582": "捕捉",
+  "203591": "自力更生",
+  "203592": "挺过去！",
+  "203632": "追梦挑战",
+  "203641": "曙光",
+  "203642": "光明",
+  "203651": "开路者",
+  "203652": "找到出路！",
+  "203662": "健步",
+  "203672": "宁静的热情",
+  "203701": "快刀斩乱麻",
+  "203702": "决断",
+  "203711": "底牌",
+  "203712": "勇气一步",
+  "203731": "精力充沛",
+  "203732": "起劲",
+  "203762": "追驰",
+  "203772": "英勇",
+  "203852": "心驰",
+  "203862": "随性步伐",
+  "203902": "俯冲",
+  "203952": "天才气质",
+  "203992": "觉醒之时",
+  "204001": "迸发的魄力",
+  "204002": "倔强",
+  "204012": "力业",
+  "204022": "关键时刻",
+  "204071": "顺风满帆",
+  "204072": "寄托心意",
+  "204082": "趁势而上",
+  "204092": "逃跑就是胜利！",
+  "204112": "毫无停滞",
+  "204122": "赌上胜负",
+  "204132": "心怀大志",
+  "204142": "浮现的活力",
+  "204151": "遥遥领先！",
+  "204152": "唯有前进",
+  "204162": "强硬手段",
+  "204181": "前人未到",
+  "204182": "巨步",
+  "204202": "策略家",
+  "204222": "再加一把劲",
+  "204243": "德尔玛赛场○",
+  "204262": "星之闪耀",
+  "204292": "超长距离恢复◎",
+  "204293": "超长距离恢复○",
+  "204331": "持之以恒，终有所成",
+  "204332": "诚恳的奔跑",
+  "204342": "顺势而进",
+  "204351": "一骑当千",
+  "204352": "奋勇直前",
+  "204362": "尽情驰骋",
+  "204372": "顺势而为",
+  "204381": "光辉灿烂",
+  "204382": "绽放光芒",
+  "204391": "悠然自得",
+  "204392": "擅长放松",
+  "204412": "无忧无虑",
+  "204432": "快于黑影",
+  "204442": "追尾",
+  "204472": "振奋之心",
+  "204481": "节奏掌控者",
+  "204482": "随心挥毫",
+  "204492": "前哨尖兵",
+  "204512": "存在感",
+  "204521": "当机立断",
+  "204522": "洞悉局势",
+  "204531": "清丽高雅",
+  "204552": "压箱底绝招",
+  "204571": "纯真无垢",
+  "204572": "唯有向着前方",
+  "204622": "连绵",
+  "204642": "我的脚步",
+  "204701": "资质的证明",
+  "204702": "贯穿全场的奔跑",
+  "204711": "振声高呼",
+  "204712": "气势高涨",
+  "204732": "滴水不漏",
+  "204741": "旷世才智",
+  "204742": "敏锐直觉",
+  "204751": "绝对优势",
+  "204752": "主导权",
+  "204762": "竭尽全力",
+  "204771": "出陣",
+  "204772": "狼煙を上げて",
+  "204792": "玩心",
+  "204802": "超规格",
+  "204811": "螺旋行家",
+  "204812": "勾勒圆弧",
+  "204892": "直情",
+  "210012": "点燃青春・速",
+  "210022": "点燃青春・体",
+  "210032": "点燃青春・力",
+  "210042": "点燃青春・根",
+  "210052": "点燃青春・智",
+  "210062": "绮罗星",
+  "210072": "梦想的途中",
+  "210082": "注视前方",
+  "210091": "比赛之精髓・速",
+  "210101": "比赛之精髓・体",
+  "210111": "比赛之精髓・力",
+  "210121": "比赛之精髓・根",
+  "210131": "比赛之精髓・智",
+  "210141": "比赛之精髓・心",
+  "210262": "日之加护",
+  "210272": "海之加护",
+  "210282": "地之加护",
+  "210292": "背负理想",
+  "210342": "梦想的再生",
+  "210352": "世代改变者",
+  "210362": "原原本本",
+  "210372": "认真休息，再来一次",
+  "210382": "美国梦",
+  "210392": "请品尝，这份报恩之礼",
+  "210401": "不负盛名之梦",
+  "415011": "急之舞",
+  "415021": "吉兆驰骋者",
+  "415041": "奉纳之愿",
+  "900061": "胜利的鼓动",
+  "900131": "显贵的使命仍需完成",
+  "900231": "∴win Q.E.D.",
+  "901021": "活泼乐章・飞驰",
+  "901171": "激昂锐意",
+  "901271": "捕捉目标！正义执行！",
+  "910151": "惠福船歌",
+  "910321": "夏空光晕",
+  "910771": "Joy to the World",
+  "910881": "夏日赛雷大放送！",
+  "911081": "宿血由此觉醒",
+  "920061": "灰色光迹：芦毛灰姑娘",
+  "920181": "Shadow Ancestress",
+  "920231": "滴水石穿、积累致胜",
+  "920241": "跃动舞步♪锁定！",
+  "920681": "众星捧月、一马当先！",
+  "91101351": "寻访黄金",
+  "91101411": "闪耀吧！迸发吧！超新星爆炸！",
+  "100903111": "神代亦未闻，此等神技",
+  "100903211": "且看我，绯色疾风",
+  "101301111": "目白家的心得",
+  "101301211": "名媛的余裕",
+  "101301311": "名优，升向天之尽头",
+  "101703111": "宏愿化作璀璨光芒",
+  "101703211": "热烈峻严",
+  "102503111": "超常体验",
+  "102503211": "非此世之物",
+  "106803111": "惊叹！卧龙出山",
+  "106803211": "踏破万里嘿呀！",
+  "107501111": "ディアナの弓矢",
+  "107602111": "初空高远，花之宴",
+  "107602211": "春意盎然，Lumière",
+  "107703111": "热气腾腾的决胜之道",
+  "107703211": "那么，准备开店！",
+  "108902111": "海蓝直球",
+  "108902211": "我已经不同以往了！",
+  "111501111": "吾意即为天理",
+  "111501221": "――敬畏、然后臣服于我",
+  "114101111": "星奔光天",
+  "114101221": "久远天际"
+ }
+}
